@@ -22,7 +22,6 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
-    - xarray >=0.16.2
     - numba >=0.51.2
     - numpy >=1.19.5
 
