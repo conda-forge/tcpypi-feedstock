@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: tcpypi
-  version: "1.5.0"
+  version: "1.6.0"
 
 package:
   name: tcpypi
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/tcpypi-${{ version }}.tar.gz
-  sha256: a70a6524977e34ef4b157e866296df6d6b49b9122e9b82ed46c7e02f16d43347
+  sha256: cbe94a4790310353a780666c776a722a24c0170a62bf3a54ed819ece7fc10563
 
 build:
   number: 0

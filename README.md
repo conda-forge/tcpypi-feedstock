@@ -190,6 +190,3 @@ Feedstock Maintainers
 * [@dgilford](https://github.com/dgilford/)
 * [@maresb](https://github.com/maresb/)
 
-
-<!-- dummy commit to enable rerendering -->
-
