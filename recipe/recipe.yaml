@@ -1,0 +1,49 @@
+schema_version: 1
+
+context:
+  name: tcpypi
+  version: "1.5.0"
+
+package:
+  name: tcpypi
+  version: ${{ version }}
+
+source:
+  url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/tcpypi-${{ version }}.tar.gz
+  sha256: a70a6524977e34ef4b157e866296df6d6b49b9122e9b82ed46c7e02f16d43347
+
+build:
+  number: 0
+  noarch: python
+  script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+
+requirements:
+  host:
+    - python ${{ python_min }}.*
+    - hatchling
+    - hatch-vcs
+    - pip
+  run:
+    - python >=${{ python_min }}
+    - numba >=0.51.2
+    - numpy >=1.19.5
+
+tests:
+  - python:
+      imports:
+        - tcpyPI
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+
+about:
+  homepage: https://github.com/dgilford/tcpyPI
+  summary: "tcpyPI: Tropical cyclone potential intensity calculations in Python"
+  license: MIT
+  license_file: LICENSE
+
+extra:
+  recipe-maintainers:
+    - maresb
+    - dgilford
